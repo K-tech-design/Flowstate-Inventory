@@ -1,0 +1,6 @@
+pandas
+requests
+snowflake-connector-python
+apache-airflow
+
+-e .
